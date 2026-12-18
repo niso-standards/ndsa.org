@@ -57,6 +57,17 @@ redirect_from: /leadership/
     </div>
 </div>
 
+<!--<div class="row coordinating-committee">
+    <div class="col-sm-10">
+        <h3>Palash Bosgang</h3>
+        <p>Palash Bosgang (1st term, 2027-2029) is the Digital Preservation Manager at Bard College's Stevenson Library, where she oversees digital preservation, institutional repository administration, and AV and image digitization and publication for library archival collections. Actively engaged in the digital preservation community, she serves on the SAA Preservation Section Steering Committee and works with the Southeastern New York Library Resources Council (SENYLRC) to co-facilitate workshops and help make digital preservation practices more approachable for small-to-medium GLAM organizations in the Hudson Valley.</p>
+    </div>
+    <div class="col-sm-2">
+         <img class="img-responsive" class="img-responsive" alt="Palash Bosgang" src="{{ '/images/coordinating-committee/Bosgang-Palash-2026.jpeg' | prepend: site.baseurl }}"> 
+    </div>
+</div>
+-->
+
 <div class="row coordinating-committee">
     <div class="col-sm-10">
         <h3>Chelsea Denault</h3>
@@ -172,15 +183,6 @@ redirect_from: /leadership/
     </div>
 </div>
 
-<!--<div class="row coordinating-committee">
-    <div class="col-sm-10">
-        <h3>Jacqueline Devereaux</h3>
-        <p>Jacqueline Devereaux (<a href="/groups/levels-of-preservation/">Levels of Digital Preservation Steering Group</a> Co-Chair, 2026-) is the Curator of Born Digital Special Collections at Vanderbilt University in Nashville, Tennessee. At Vanderbilt, she oversees the website archiving program, born digital ingest and processing, and training fellow library staff members. Her interests include digital preservation advocacy and engaging K-12 students in archives. Previously, she worked in museums, taught 4th grade social studies, and researched informal memory keeping strategies in theme parks.</p> 
-    </div>
-    <div class="col-sm-2">
-        <img class="img-responsive" alt="Jacqueline Devereaux" src="{{ '/images/coordinating-committee/Devereaux.jpg' | prepend: site.baseurl }}">
-    </div>
-</div>-->
 
 <div class="row coordinating-committee">
     <div class="col-sm-10">
@@ -291,15 +293,7 @@ redirect_from: /leadership/
     </div>
 </div>
 
-<!--<div class="row coordinating-committee">
-    <div class="col-sm-10">
-        <h3>Robin Ruggaber</h3>
-        <p>Robin Ruggaber, (<a href="/groups/infrastructure/">Infrastructure Interest Group</a> Co-Chair; 1st term, 2022-2024), works as the Director for Strategic Technology Partnerships & Initiatives for the University of Virginia Library. As a founding member of several opensource repository technologies, preservation, open access, and accessibility solutions  (Fedora, Blacklight, Samvera, Academic Preservation Trust, Investment in Open Infrastructure, and Education Materials Made Accessible), UVA has a long-standing commitment to protecting availability and open access to intellectual and cultural knowledge. Robin serves in a strategic or technical advisory capacity in these types of technical collaborations, forges new partnerships, and serves as a technology consultant within UVA and across higher education.  She is drawn to the complex problems facing the digital stewardship community and sees the work of NDSA as critical to addressing those challenges.</p>
-    </div>
-    <div class="col-sm-2">
-        <img class="img-responsive" alt="Robin Ruggaber" src="{{ '/images/coordinating-committee/Ruggaber.jpg' | prepend: site.baseurl }}">
-    </div>
-</div>-->
+
 
 <div class="row coordinating-committee">
     <div class="col-sm-10">
@@ -365,35 +359,7 @@ redirect_from: /leadership/
 </div>
 
 
-<!--<div class="row coordinating-committee">
-    <div class="col-sm-10">
-        <h3>Amy Allen</h3>
-        <p>Amy Allen (<a href="/groups/storage-survey/">Storage Survey Working Group</a> Co-Chair) is the University Archivist at the University of Arkansas. In this role she is responsible for the life cycle of both physical and digital records, including donations, accessions, processing, preservation, and providing access. She creates policy for the University Archives and serves on leadership teams guiding policy and procedure development and revision for the broader division. </p>
-    </div>
-    <div class="col-sm-2">
-        <img class="img-responsive" alt="Amy Allen" src="{{ '/images/coordinating-committee/AllenAmy2023.jpg' | prepend: site.baseurl }}">
-    </div>
-</div>-->
 
-<!--<div class="row coordinating-committee">
-    <div class="col-sm-10">
-        <h3>Felicity Dykas</h3>
-        <p>Felicity Dykas (<a href="/groups/standards-and-practices/">Standards and Practices Interest Group</a> Co-Chair; 1st term, 2019-2021) is an adjunct instructor and Librarian IV Emerita at the University of Missouri. Previously, she served as Head of Digital Services at the University of Missouri Libraries, overseeing the work of MOspace (the University of Missouri institutional repository), the MU Digital Library, and digitization work. She also has experience as a cataloger, catalog department head, library website co-chair, and ILS redesign chair. Her professional interests include open access, equitable access to digital resources, long-term preservation of digital resources, the organization of information, and the development and promotion of useful standards for discovery and preservation of information resources.</p>
-    </div>
-    <div class="col-sm-2">
-        <img class="img-responsive" alt="Felicity Dykas" src="{{ '/images/coordinating-committee/Dykas2020.jpg' | prepend: site.baseurl }}">
-    </div>
-</div>-->
-
- <!--<div class="row coordinating-committee">
-    <div class="col-sm-10">
-        <h3>Elizabeth England</h3>
-        <p>Elizabeth England (1st term, 2021-2023) is Senior Digital Preservation Specialist at the U.S. National Archives and Records Administration, where she participates in strategic and operational initiatives and services for the preservation of born-digital and digitized records of the federal government. Prior to joining NARA, Elizabeth was the Digital Archivist and a National Digital Stewardship Resident (NDSR) at Johns Hopkins University. Elizabeth previously served as co-chair of the 2021 NDSA Staffing Survey and on the NDSA Communications and Publications Working Group.</p>
-    </div>
-    <div class="col-sm-2">
-         <img class="img-responsive" class="img-responsive" alt="Elizabeth England" src="{{ '/images/coordinating-committee/England2020.jpg' | prepend: site.baseurl }}"> 
-    </div>
-</div>-->
 
 <!--<div class="row coordinating-committee">
     <div class="col-sm-10">
